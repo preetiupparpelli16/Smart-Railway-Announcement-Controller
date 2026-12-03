@@ -160,7 +160,7 @@ flowchart TD
 ```
                        
 
-Flowchart Explanation
+## Flowchart Explanation
 
 1. The microcontroller initializes all required peripherals.
 2. A welcome message appears on the LCD.
@@ -267,7 +267,7 @@ flowchart TD
 
     style A fill:#dbeafe,stroke:#2563eb,stroke-width:2px
 ```
- Module Responsibilites
+ ## Module Responsibilites
 
 The following table describes the responsibilities of each source file and header file used in the Smart Railway Announcement Controller project.
 
