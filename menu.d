@@ -1,0 +1,11 @@
+menu.o: menu.c
+menu.o: C:\KeilARM\ARM\INC\Philips\LPC21xx.h
+menu.o: types.h
+menu.o: lcd.h
+menu.o: delay.h
+menu.o: kpm.h
+menu.o: rtc.h
+menu.o: all_peripheral_defines.h
+menu.o: C:\KeilARM\ARM\RV31\INC\stdlib.h
+menu.o: trainDB.h
+menu.o: menu.h
